@@ -7,3 +7,6 @@ There is only one explanation: the legends and fables that bare witness to the [
 Antarctica is gone now, but it was real, and it will not be forgotten.
 
 Author: Dr. Quin Medici
+Citations:
+* [Hydrosonarcartography](https://github.com/joshwarecom/20x20x2021/wiki/Hydrosonarcartography)
+* [Great Whale War](https://github.com/joshwarecom/20x20x2021/wiki/Great-Whale-War)
